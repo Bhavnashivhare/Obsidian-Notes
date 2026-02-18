@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "Sprintplanning"
             }
+          },
+          {
+            "id": "32c555e31f9b7f09",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Communication, Stakeholders & Decisions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Communication, Stakeholders & Decisions"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -94,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Sprintplanning.md",
+                "file": "Communication, Stakeholders & Decisions.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +119,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Sprintplanning"
+              "title": "Backlinks for Communication, Stakeholders & Decisions"
             }
           },
           {
@@ -113,12 +128,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Sprintplanning.md",
+                "file": "Communication, Stakeholders & Decisions.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Sprintplanning"
+              "title": "Outgoing links from Communication, Stakeholders & Decisions"
             }
           },
           {
@@ -156,13 +171,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Sprintplanning.md",
+                "file": "Communication, Stakeholders & Decisions.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Sprintplanning"
+              "title": "Outline of Communication, Stakeholders & Decisions"
             }
           },
           {
@@ -194,8 +209,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "480ca77a57056326",
+  "active": "32c555e31f9b7f09",
   "lastOpenFiles": [
-    "Sprintplanning.md"
+    "Sprintplanning.md",
+    "Communication, Stakeholders & Decisions.md"
   ]
 }
